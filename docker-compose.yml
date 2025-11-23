@@ -1,0 +1,14 @@
+version: "3.9" #для старых версий, для новых - убрать
+
+services:
+  ydrive_bot:
+    build: .
+    container_name: ydrive_bot
+    restart: unless-stopped
+
+    env_file:
+      - .env
+
+    volumes:
+      - ./checkpoints:/app/checkpoints
+      - ./tg_tmp:/app/tg_tmp #чтобы хранить кропы на хосте, можно убрать

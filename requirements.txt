@@ -1,0 +1,8 @@
+aiogram==3.22.0
+ultralytics==8.3.209
+torch==2.2.2
+torchvision==0.17.2
+numpy==1.26.4
+pandas==2.3.2
+pillow==11.1.0
+python-dotenv==0.21.0
